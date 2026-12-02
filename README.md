@@ -10,9 +10,7 @@
 ![Status](https://img.shields.io/badge/status-manuscrito%20em%20prepara%C3%A7%C3%A3o-yellow)
 
 > Este repositório traz o código, os dados processados, as figuras e o manuscrito do artigo
-> **"Coeficiente de resposta da produtividade ao déficit hídrico por fase da soja no Brasil"**,
-> em preparação para a revista **[Agrometeoros](https://apct.sede.embrapa.br/agrometeoros)**
-> (Embrapa e Sociedade Brasileira de Agrometeorologia).
+> **"Coeficiente de resposta da produtividade ao déficit hídrico por fase da soja no Brasil"**.
 
 ![Mapas do Ky por fase](figuras/fig2_mapas.png)
 
