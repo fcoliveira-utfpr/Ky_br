@@ -1,0 +1,12 @@
+# ambiente e execução
+.venv/
+.run/
+__pycache__/
+artigo/node_modules/
+artigo/prev/
+.DS_Store
+# saídas por ponto-safra (consolidadas em ensaio.csv e ky.csv)
+resultados/*/sim/
+
+# conteúdo do artigo não deve ser enviado
+/artigo/
