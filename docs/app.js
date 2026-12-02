@@ -9,12 +9,27 @@ const soilNames = {
   argiloarenoso: 'Argiloarenoso',
   francoarenoso: 'Franco-arenoso'
 };
-const colors = ['#e9bd69', '#cbd782', '#96b56f', '#588661', '#28513f'];
+const colors = ['#fff8d6', '#f7df75', '#f2c62c', '#8b7118', '#171717'];
 const state = { rows: [], summary: null, markers: [], selected: null, chart: null, group: 'region' };
 const phaseSelect = document.querySelector('#phase-select');
 const yearSelect = document.querySelector('#year-select');
 const soilSelect = document.querySelector('#soil-select');
 const mapStatus = document.querySelector('#map-status');
+const menuToggle = document.querySelector('#menu-toggle');
+const mainMenu = document.querySelector('#main-menu');
+
+menuToggle.addEventListener('click', () => {
+  const open = menuToggle.getAttribute('aria-expanded') !== 'true';
+  menuToggle.setAttribute('aria-expanded', String(open));
+  mainMenu.hidden = !open;
+});
+mainMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  menuToggle.setAttribute('aria-expanded', 'false');
+  mainMenu.hidden = true;
+}));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') { menuToggle.setAttribute('aria-expanded', 'false'); mainMenu.hidden = true; }
+});
 
 function parseCsv(text) {
   const records = [];
@@ -172,7 +187,7 @@ function renderHistory(rows) {
   if (!window.Chart) return;
   state.chart = new Chart(document.querySelector('#history-chart'), {
     type: 'line',
-    data: { labels: years, datasets: [{ data: values, borderColor: '#4d7851', backgroundColor: 'rgba(91,137,87,.12)', pointBackgroundColor: '#d97947', pointRadius: 2.3, pointHoverRadius: 4, borderWidth: 1.8, fill: true, tension: .25, spanGaps: true }] },
+    data: { labels: years, datasets: [{ data: values, borderColor: '#171717', backgroundColor: 'rgba(242,198,44,.2)', pointBackgroundColor: '#f2c62c', pointBorderColor: '#171717', pointRadius: 2.3, pointHoverRadius: 4, borderWidth: 1.8, fill: true, tension: .25, spanGaps: true }] },
     options: {
       responsive: true, maintainAspectRatio: false, animation: false,
       plugins: { legend: { display: false }, tooltip: { displayColors: false, callbacks: { label: context => `Ky ${numberText(context.raw)}` } } },

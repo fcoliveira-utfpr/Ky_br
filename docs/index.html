@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f3ec">
+  <meta name="theme-color" content="#f2c62c">
   <meta name="description" content="Explore o coeficiente de resposta da produtividade da soja ao déficit hídrico por fase, região e safra no Brasil.">
   <title>Ky da soja no Brasil — por fase</title>
   <link rel="preconnect" href="https://unpkg.com">
@@ -13,29 +13,34 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="Ky da soja, início"><span class="brand-mark">K<sub>y</sub></span><span>SOJA <i>·</i> BRASIL</span></a>
-    <nav aria-label="Navegação principal">
-      <a href="#explorar">Explorar dados</a>
+    <a class="brand" href="#inicio" aria-label="Ky da soja, início"><span class="brand-mark">K<sub>y</sub></span><span><b>Ky SOJA</b><small>BRASIL</small></span></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu"><span>MENU</span><span class="menu-glyph" aria-hidden="true">☰</span></button>
+    <nav class="main-menu" id="main-menu" aria-label="Navegação principal" hidden>
+      <a href="#inicio">Início</a>
+      <a href="#explorar">Mapa interativo</a>
       <a href="#resultados">Resultados</a>
       <a href="#metodo">Método</a>
+      <a href="https://github.com/fcoliveira-utfpr/Ky_br" target="_blank" rel="noreferrer">Repositório ↗</a>
     </nav>
-    <a class="repo-link" href="https://github.com/fcoliveira-utfpr/Ky_br" target="_blank" rel="noreferrer">Repositório <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
     <section class="hero" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot"></span> MODELAGEM AGRÍCOLA · BRASIL</p>
-        <h1>Quando falta água,<br>a fase <em>importa.</em></h1>
-        <p class="hero-lede">Explore como o déficit hídrico afeta a produtividade da soja, safra a safra e ponto a ponto.</p>
-        <a class="hero-cta" href="#explorar">Explorar o mapa <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow"><span class="live-dot"></span> PESQUISA AGRÍCOLA · BRASIL</p>
+        <h1>Ky da soja<br><em>por fase.</em></h1>
+        <p class="hero-lede">Como a falta de água afeta a produtividade da soja? Explore as estimativas em cada região, ponto e safra.</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-sun"></div><div class="art-ridge ridge-back"></div><div class="art-ridge ridge-front"></div>
-        <div class="plant plant-a"><i></i><i></i><b></b></div><div class="plant plant-b"><i></i><i></i><b></b></div><div class="plant plant-c"><i></i><i></i><b></b></div>
-        <div class="art-caption">224 pontos · 24 safras</div>
+      <div class="hero-foot"><span>COEFICIENTE DE RESPOSTA AO DÉFICIT HÍDRICO</span><span>224 PONTOS · 24 SAFRAS</span></div>
+    </section>
+
+    <section class="entry-section" aria-label="Áreas do projeto">
+      <div class="entry-heading"><p class="eyebrow">EXPLORE A PESQUISA</p><span>ESCOLHA POR ONDE COMEÇAR <b>↓</b></span></div>
+      <div class="entry-cards">
+        <a class="entry-card" href="#explorar"><span class="entry-icon" aria-hidden="true">⌖</span><span class="entry-overline">01 · EXPLORAÇÃO</span><h2>Mapa interativo</h2><p>Compare as estimativas por fase, safra e tipo de solo em cada ponto.</p><span class="entry-link">Abrir mapa <b>↗</b></span></a>
+        <a class="entry-card" href="#resultados"><span class="entry-icon" aria-hidden="true">▥</span><span class="entry-overline">02 · COMPARAÇÃO</span><h2>Resultados</h2><p>Veja medianas e intervalos do Ky entre regiões e tipos de solo.</p><span class="entry-link">Ver resultados <b>↗</b></span></a>
+        <a class="entry-card" href="#metodo"><span class="entry-icon" aria-hidden="true">◌</span><span class="entry-overline">03 · PESQUISA</span><h2>Como foi feito</h2><p>Conheça o experimento virtual e o modelo de cultura usado.</p><span class="entry-link">Ler o método <b>↗</b></span></a>
       </div>
-      <div class="hero-foot"><span>COEFICIENTE DE RESPOSTA AO DÉFICIT HÍDRICO</span><span>LAT. 2,5° S — 32,5° S</span></div>
     </section>
 
     <section class="metrics" aria-label="Números principais">
