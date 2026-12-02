@@ -155,9 +155,13 @@ cd artigo && npm install && node gerar_artigo.js
 
 **Próximos passos:**
 
-- Página interativa (GitHub Pages) com o Ky de cada ponto.
 - Escala para todos os municípios com os emuladores da biblioteca
   [cropemu](https://github.com/fcoliveira-utfpr/emulator_crop).
+
+## 🌐 Página interativa
+
+Explore o Ky por ponto, fase, safra e tipo de solo em **[Ky da soja no Brasil](https://fcoliveira-utfpr.github.io/Ky_br/)**.
+Os arquivos publicados ficam em `docs/`; para regenerar os dados compactos da página após atualizar a rodada nacional, execute `python docs/build_data.py`.
 
 ## 🙏 Agradecimentos
 
