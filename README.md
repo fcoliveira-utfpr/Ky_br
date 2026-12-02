@@ -147,20 +147,11 @@ cd artigo && npm install && node gerar_artigo.js
 
 | | |
 |---|---|
-| **Revista** | Agrometeoros (Embrapa e SBAgro) |
+| **Revista** | NP |
 | **Idioma** | Português, com resumo e abstract |
 | **Formato** | Word, Times 12, espaço duplo, linhas numeradas, até 25 páginas, referências ABNT |
 | **Situação** | Primeira versão completa; faltam conferir valores da FAO, completar referências e incluir autores |
 
-**Pendências antes da submissão:**
-
-- [ ] Conferir os valores de Ky da soja na FAO 33 e na FAO 66.
-- [ ] Completar volume, páginas e DOI das referências marcadas com [CONFERIR].
-- [ ] Citar a calibração brasileira e o GMR efetivo com DOI. A revista não aceita dados não
-  publicados.
-- [ ] Rodar com os 3 solos ponderados (hoje é só o solo dominante).
-- [ ] Inserir autores, afiliações e financiamento.
-- [ ] Decidir a posição de tabelas e figuras. Hoje estão no texto; as normas pedem no final.
 
 **Próximos passos:**
 
@@ -173,7 +164,4 @@ cd artigo && npm install && node gerar_artigo.js
 CAPES, Fundação Araucária e Universidade Tecnológica Federal do Paraná (UTFPR), Campus Santa
 Helena.
 
-## 📬 Contato
 
-Universidade Tecnológica Federal do Paraná (UTFPR), Campus Santa Helena, PR.
-Dúvidas e sugestões pelas [issues](../../issues) do repositório.
