@@ -6,8 +6,6 @@
 ![Python](https://img.shields.io/badge/python-3.13-3776AB)
 ![Simulações](https://img.shields.io/badge/simula%C3%A7%C3%B5es-68.510-orange)
 ![Pontos](https://img.shields.io/badge/pontos-224-blue)
-![Revista](https://img.shields.io/badge/revista-Agrometeoros%20(Embrapa%2FSBAgro)-8a2be2)
-![Status](https://img.shields.io/badge/status-manuscrito%20em%20prepara%C3%A7%C3%A3o-yellow)
 
 > Este repositório traz o código, os dados processados, as figuras e o manuscrito do artigo
 > **"Coeficiente de resposta da produtividade ao déficit hídrico por fase da soja no Brasil"**.
