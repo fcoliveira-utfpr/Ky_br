@@ -133,7 +133,9 @@ def fig1(lon=-54.5, lat=-13.5, safra=2015, fase="enchimento"):
         s = o["agua"].SWTD.loc[ini:fim]
         a2.plot(s.index, s.values, color=cor, lw=1.6 if ls == "-" else 1.2, ls=ls, label=rot)
     a2.set_ylabel("Água no solo (mm)")
-    a2.legend(frameon=False, fontsize=7, loc="lower left")
+    y0, y1 = a2.get_ylim()
+    a2.set_ylim(y0 - 0.12 * (y1 - y0), y1)        # espaço para a legenda em uma linha, abaixo das curvas
+    a2.legend(frameon=False, fontsize=7, loc="lower left", ncol=3)
     # ET diária
     for o, rot, cor, ls in [(P, "ETm", TXT, "-"), (D50, "ETa, 50%", CAT[1], (0, (4, 2))), (D0, "ETa, 0%", CAT[1], "-")]:
         s = o["et"].ETAA.loc[ini:fim].rolling(3, center=True, min_periods=1).mean()
